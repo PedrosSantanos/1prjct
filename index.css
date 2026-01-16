@@ -1,0 +1,473 @@
+.urokparfume-container1 {
+  width: 100%;
+  display: flex;
+  overflow: auto;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.urokparfume-thq-urokparfume-elm {
+  width: 100%;
+  height: 900px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.urokparfume-thq-image-elm {
+  top: 70px;
+  left: 0px;
+  width: 1440px;
+  height: 830px;
+  position: absolute;
+  border-radius: 24px 24px 0 0;
+}
+ 
+.urokparfume-thq-text-elm10 {
+  top: 126px;
+  left: 40px;
+  color: rgba(255, 255, 255, 1);
+  width: 1130px;
+  height: auto;
+  position: absolute;
+  font-size: 128px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 97.00000286102295%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-text-elm11 {
+  font-weight: 400;
+}
+ 
+.urokparfume-thq-text-elm13 {
+  top: 110px;
+  left: 1066px;
+  color: rgba(255, 255, 255, 0.800000011920929);
+  width: 334px;
+  height: auto;
+  position: absolute;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: right;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 120.00000476837158%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-text-elm14 {
+  top: 814px;
+  left: 40px;
+  color: rgba(255, 255, 255, 0.800000011920929);
+  width: 377px;
+  height: auto;
+  position: absolute;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 120.00000476837158%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-frame2-elm {
+  gap: 10px;
+  top: 405px;
+  left: 40px;
+  width: 201px;
+  display: flex;
+  padding: 16px 24px;
+  position: absolute;
+  align-items: center;
+  border-radius: 64px;
+  justify-content: center;
+  background-color: rgba(25, 25, 25, 1);
+}
+ 
+.urokparfume-thq-text-elm15 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 18px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-frame7-elm {
+  gap: 12px;
+  top: 630px;
+  left: 701px;
+  width: 715px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+}
+ 
+.urokparfume-thq-frame6-elm {
+  gap: 39px;
+  height: 230px;
+  display: flex;
+  padding: 24px;
+  align-items: flex-end;
+  flex-shrink: 0;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 24px;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 0.10000000149011612);
+}
+ 
+.urokparfume-thq-frame5-elm {
+  gap: 16px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-end;
+  flex-direction: column;
+}
+ 
+.urokparfume-thq-text-elm16 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 36px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: right;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-text-elm17 {
+  color: rgba(255, 255, 255, 0.800000011920929);
+  width: 183px;
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: right;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-text-elm19 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 36px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: right;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-frame4-elm {
+  width: 230px;
+  height: 230px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 24px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.urokparfume-thq-image2-elm1 {
+  top: 0px;
+  left: 0px;
+  width: 230px;
+  height: 230px;
+  position: absolute;
+}
+ 
+.urokparfume-thq-image1-elm {
+  top: 0px;
+  left: 0px;
+  width: 230px;
+  height: 230px;
+  position: absolute;
+}
+ 
+.urokparfume-thq-buttonarrow-elm {
+  top: 12px;
+  left: 172px;
+  width: 46px;
+  height: 30px;
+  position: absolute;
+}
+ 
+.urokparfume-thq-frame3-elm {
+  width: 230px;
+  height: 230px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 24px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.urokparfume-thq-image2-elm2 {
+  top: 0px;
+  left: 0px;
+  width: 230px;
+  height: 230px;
+  position: absolute;
+}
+ 
+.urokparfume-thq-polygon1-elm {
+  top: 90px;
+  left: 139px;
+  width: 49px;
+  height: 49px;
+  position: absolute;
+}
+ 
+.urokparfume-thq-text-elm20 {
+  top: 29px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: right;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-menuright-elm {
+  top: 17px;
+  left: 558px;
+  width: 324px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  border-radius: 24px;
+  background-color: rgba(230, 230, 230, 1);
+}
+ 
+.urokparfume-thq-noveautes-elm1 {
+  gap: 10px;
+  display: flex;
+  padding: 12px 16px;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.urokparfume-thq-text-elm21 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: right;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-produits-elm {
+  gap: 10px;
+  display: flex;
+  padding: 12px 16px;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+  background-color: rgba(25, 25, 25, 1);
+}
+ 
+.urokparfume-thq-text-elm22 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: right;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-promotions-elm1 {
+  gap: 10px;
+  display: flex;
+  padding: 12px 16px;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.urokparfume-thq-text-elm23 {
+  color: rgba(0, 0, 0, 1);
+  width: 82px;
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: right;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-menuleft-elm {
+  top: 17px;
+  left: 1191px;
+  width: 225px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  border-radius: 24px;
+  background-color: rgba(230, 230, 230, 1);
+}
+ 
+.urokparfume-thq-noveautes-elm2 {
+  gap: 10px;
+  display: flex;
+  padding: 12px 16px;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.urokparfume-thq-text-elm25 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-promotions-elm2 {
+  gap: 10px;
+  display: flex;
+  padding: 12px 16px;
+  position: relative;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.urokparfume-thq-text-elm26 {
+  color: rgba(0, 0, 0, 1);
+  width: 82px;
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-thq-group4-elm {
+  top: -8px;
+  left: 101px;
+  width: 21px;
+  height: 21px;
+  display: flex;
+  z-index: 1;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.urokparfume-thq-ellipse10-elm {
+  top: 0px;
+  left: 0px;
+  width: 21px;
+  height: 21px;
+  position: absolute;
+}
+ 
+.urokparfume-thq-text-elm28 {
+  top: 6px;
+  left: 7px;
+  color: rgba(255, 255, 255, 1);
+  width: 8px;
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Medium;
+  text-align: right;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 89.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.urokparfume-link {
+  display: contents;
+}
+ 
+.urokparfume-container2 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.urokparfume-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.urokparfume-text6 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
